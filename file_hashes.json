@@ -1,0 +1,58 @@
+[
+    {
+        "文件名": "Aliases.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/Aliases.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "b9d94d1f47ae149fdda2b3e111686d6ac8294dbf4f3c464fea0c4003218f5fa9",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "DISABLED Formats.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/DISABLED Formats.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "de10b1b7b1df62b8fef09e079ce1471856ef14c2e23bfc1ce8b00d6b9f860279",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "EmptyGlowMap.dds",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/EmptyGlowMap.dds",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "698909d4acc247785f7b36b59aba9ce9d57bb2460dcaccea8abf41cb3456dd38",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "FlatNormalMap.dds",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/FlatNormalMap.dds",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "9a9f338d2c75ed73770382fd57c011ef52d972131a0a8ca9f7818214f13d898f",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "Includes.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/Includes.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "666a580c6bee5d71deb130c259ee6ef3053e8bac90e15d303c8e74e492c9afcf",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "Matches.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/Matches.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "a8b27ba288423b506d58712d895ef9d7f47a108cedf37bcfceeef669fc2d9ee9",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "Resources.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/Resources.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "4699ea9c81cfe6efafc28e9c94b8bf86db3be165f2f72a4ae8375f603868156a",
+        "文件描述": "绝区零皮肤修复附属"
+    },
+    {
+        "文件名": "SlotFix.ini",
+        "下载地址": "http://8.148.29.151/文件更新/加载器文件更新/绝区零/SlotFix.ini",
+        "本地路径": "./backing/Config/ZZZ/ZZMI/Libraries/SlotFix/",
+        "文件哈希": "f5e34384372248ccb652fb7d870ed707447773f26fdc7cf361ffd4312e160784",
+        "文件描述": "绝区零皮肤修复附属"
+    }
+]
